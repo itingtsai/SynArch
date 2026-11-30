@@ -1,9 +1,8 @@
 ## 3D Synthesis for Architectural Design (WACV 2025)
 
-This is the repository that contains source code for the [syn_arch_2025 website](https://itingtsai.github.io/syn_arch_2025).
+This is the repository that contains source code for the [SynArch website](https://itingtsai.github.io/syn_arch_2025).
 
-If you find syn_arch useful, please cite:
-
+BibTeX:
 ```tex
 @InProceedings{Tsai20253D,
     author    = {Tsai, I-Ting and Hariharan, Bharath},
