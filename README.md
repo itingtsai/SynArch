@@ -5,7 +5,7 @@ This is the repository that contains source code for the [SynArch website](https
 If you find syn_arch useful, please cite:
 
 ```tex
-@InProceedings{Tsai_2025_WACV,
+@InProceedings{Tsai20253D,
     author    = {Tsai, I-Ting and Hariharan, Bharath},
     title     = {{3D} Synthesis for Architectural Design},
     booktitle = {Proceedings of the Winter Conference on Applications of Computer Vision (WACV)},
